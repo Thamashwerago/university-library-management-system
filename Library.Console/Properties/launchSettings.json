@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "Library.Console": {
+      "commandName": "Project"
+    }
+  }
+}

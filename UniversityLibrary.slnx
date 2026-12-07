@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Library.Console/Library.Console.csproj" />
+  <Project Path="Library.Core/Library.Core.csproj" />
+  <Project Path="Library.Data/Library.Data.csproj" />
+  <Project Path="Library.Desktop/Library.Desktop.csproj" />
+</Solution>
